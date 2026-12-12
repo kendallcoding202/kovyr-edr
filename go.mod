@@ -5,7 +5,7 @@ go 1.27.5
 require (
 	github.com/go-ole/go-ole v1.2.6
 	github.com/yusufpapurcu/wmi v1.2.4
-	golang.org/x/sys v0.41.0
+	golang.org/x/sys v0.51.0
 )
 
 // Since Go 1.27, an SSL_CERT_FILE or SSL_CERT_DIR environment variable

@@ -3,7 +3,7 @@ module github.com/kendallcoding202/kovyr-edr
 go 1.27.5
 
 require (
-	github.com/go-ole/go-ole v1.2.6
+	github.com/go-ole/go-ole v1.3.0
 	github.com/yusufpapurcu/wmi v1.2.4
 	golang.org/x/sys v0.51.0
 )
